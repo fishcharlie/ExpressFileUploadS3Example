@@ -1,3 +1,5 @@
+
+
 # ExpressFileUploadS3Example
 
 
@@ -39,7 +41,7 @@
 ### Project Setup Steps
 
 1.  After creating an IAM user and S3 bucket, clone this repo to your computer.
-2.  Run `npm install` once in the project directory to install all dependancies required for this project.
+2.  Run `npm install` once in the project directory to install all dependencies required for this project.
 3.  Change the `keys.js` file to include your IAM user keys and the name of your S3 bucket.
 4.  Review the code, and implement in your own projects or applications.
 5.  Have fun!!!
